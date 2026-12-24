@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Injector/injector.vcxproj" Id="f0c15196-fee0-493e-9367-49f408731477" />
+</Solution>
