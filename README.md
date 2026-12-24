@@ -37,4 +37,4 @@ flowchart TD
 1. Open `OrgInternal/fn Internal Base.sln` and build `Release | x64` to output `OrgInternal/Build/cheat.dll`.
 2. Open `Injector/Injector.slnx` and build `Release | x64` for the loader.
 
-https://i.imgur.com/EQaAL22.jpeg
+![Image](https://i.imgur.com/EQaAL22.jpeg)
